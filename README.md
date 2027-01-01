@@ -37,3 +37,7 @@ To develop innovative AI-powered products and contribute to cutting-edge technol
 ## 📊 GitHub Statistics
 
 ![GitHub Stats](https://github-stats-extended.vercel.app/api?username=santhosh-manimaran&show_icons=true&theme=tokyonight)
+
+## 👀 Profile Views
+
+![Profile Views](https://komarev.com/ghpvc/?username=santhosh-manimaran&label=Profile%20Views&color=blue&style=flat)
