@@ -21,8 +21,7 @@
 To develop innovative AI-powered products and contribute to cutting-edge technology.
 
 ## 🤝 Connect With Me
-- LinkedIn: www.linkedin.com/in/
-santhoshmanimaran
+- LinkedIn: www.linkedin.com/in/santhoshmanimaran
 
 ---
 ⭐ Thanks for visiting my profile!
