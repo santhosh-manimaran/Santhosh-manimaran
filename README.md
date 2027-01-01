@@ -1,16 +1,27 @@
-## Hi there 👋
+# Hi, I'm Santhosh Manimaran 👋
 
-<!--
-**santhosh-manimaran/Santhosh-manimaran** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Aspiring AI Engineer & Product Developer
 
-Here are some ideas to get you started:
+🚀 Passionate about Artificial Intelligence, Machine Learning and Product Innovation.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🧠 Areas of Interest
+- Artificial Intelligence
+- Machine Learning
+- Data Science
+- Product Development
+- Emerging Technologies
+
+## 💻 Technical Skills
+- Python
+- Flutter
+- Dart
+- AI & ML Fundamentals
+
+## 🎯 Career Objective
+To develop innovative AI-powered products and contribute to cutting-edge technology.
+
+## 🤝 Connect With Me
+- LinkedIn: Coming Soon
+
+---
+⭐ Thanks for visiting my profile!
