@@ -8,8 +8,10 @@
 - Artificial Intelligence
 - Machine Learning
 - Data Science
-- Product Development
+- Product design and Development 
 - Emerging Technologies
+- AI driven marketing
+- Data analytics 
 
 ## 💻 Technical Skills
 - Python
